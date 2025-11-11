@@ -1,5 +1,5 @@
 [project]
-name = "mitmproxy-mcp"
+name = "iflow-mcp_mitmproxy-mcp"
 version = "0.1.0"
 description = "A MCP server project"
 readme = "README.md"
@@ -18,3 +18,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 mitmproxy-mcp = "mitmproxy_mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mitmproxy_mcp"]
